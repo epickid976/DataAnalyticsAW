@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/CheckAllData.sql" value="b6741166-b449-4dcf-b71d-4f4243e32f0d" />
+    <file url="file://$PROJECT_DIR$/Fix Project.sql" value="b6741166-b449-4dcf-b71d-4f4243e32f0d" />
+    <file url="file://$PROJECT_DIR$/FixDatabase.sql" value="b6741166-b449-4dcf-b71d-4f4243e32f0d" />
+  </component>
+</project>
